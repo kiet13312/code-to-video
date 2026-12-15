@@ -1,0 +1,41 @@
+plugins {
+    id 'com.android.application'
+}
+android {
+    namespace 'com.codevideo.app'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.codevideo.app'
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName '1.0.0'
+    }
+    // Java/WebView has no native ABI-specific libraries; these are separate named installers.
+    flavorDimensions 'package'
+    productFlavors {
+        arm32 {
+            dimension 'package'
+            applicationIdSuffix '.arm32'
+            resValue 'string', 'app_name', 'Code → Video 32-bit'
+        }
+        arm64 {
+            dimension 'package'
+            applicationIdSuffix '.arm64'
+            resValue 'string', 'app_name', 'Code → Video 64-bit'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+        }
+        debug {
+            applicationIdSuffix '.debug'
+        }
+    }
+}

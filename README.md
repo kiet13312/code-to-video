@@ -106,8 +106,8 @@ termux-setup-storage   # required only if you want to move videos to shared stor
 ## Installation
 
 ```bash
-git clone https://github.com/Frhanz79/code-video.git
-cd code-video
+git clone https://github.com/kiet13312/code-to-video.git
+cd code-to-video
 node server.js
 ```
 
@@ -409,7 +409,7 @@ The APK opens the local Code → Video server at `http://127.0.0.1:3000/`. The r
 
 ```sh
 pkg update && pkg install nodejs ffmpeg git -y
-cd ~/code-video
+cd ~/code-to-video
 node server.js
 ```
 
