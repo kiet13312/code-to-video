@@ -31,6 +31,9 @@ android {
     }
     buildTypes {
         release {
+            // Use the standard debug certificate so CI produces installable APKs without secrets.
+            // For Play Store publishing, replace this with a private release signing key.
+            signingConfig signingConfigs.debug
             minifyEnabled false
             shrinkResources false
         }
